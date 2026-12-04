@@ -1,0 +1,9 @@
+.env
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+__pycache__/
+outputs/
+wandb/
